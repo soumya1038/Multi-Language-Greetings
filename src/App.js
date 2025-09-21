@@ -41,9 +41,9 @@ class App extends Component {
     const {activeLanguageData} = this.state
     // console.log(activeLanguageData)
     return (
-      <div>
-        <h1>Multilingual Greetings</h1>
-        <ul>
+      <div className="main-container">
+        <h1 className="main-heading">Multilingual Greetings</h1>
+        <ul className="button-list-container">
           {languageGreetingsList.map(each => (
             <GreetingButton
               activeLanguageButton={each}

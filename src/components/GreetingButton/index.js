@@ -1,4 +1,5 @@
 import {GreetButton} from './styledComponents'
+import './index.css'
 
 const GreetingButton = props => {
   const {activeLanguageButton, onchangeActiveLanguage, isActive} = props
@@ -10,8 +11,13 @@ const GreetingButton = props => {
 
   return (
     <>
-      <li>
-        <GreetButton type="button" onClick={onclickButton} isActive={isActive}>
+      <li className="button-li">
+        <GreetButton
+          type="button"
+          className="button"
+          onClick={onclickButton}
+          isActive={isActive}
+        >
           {buttonText}
         </GreetButton>
       </li>
